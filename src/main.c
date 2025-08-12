@@ -1,6 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#include "read_file.h"
 
 char* to_path(char* req) {
    // Input: "GET /blog HTTP/1.1"
